@@ -1,0 +1,407 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.barra {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    height: 100px;
+}
+
+/* LOGO */
+.logo {
+    margin-left: 10px;
+    height: 70px;
+    width: 105px;
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    color: green;
+}
+
+/* BOTONES SUPERIORES DERECHOS */
+.botones-derecha{
+    margin-right: 40px;
+    margin-left: auto;
+    display: flex;
+    gap: 15px;
+}
+
+.find-store:hover {
+    color: green;
+    cursor: pointer;
+}
+
+.icon-location {
+    height: 20px;
+    width: 20px;
+}
+
+.icon-location:hover {
+    color: green;
+    cursor: pointer;
+}
+
+.btn-signin {
+    margin-left: 10px;
+    border-radius: 20px;
+    height: 35px;
+    width: 75px;
+    font-weight:bold;
+}
+
+.btn-signin:hover {
+    background-color: rgba(229, 229, 229);
+    cursor: pointer;
+}
+
+.btn-joinow {
+    margin-left: 10px;
+    border-radius: 20px;
+    height: 35px;
+    width: 85px;
+    background-color: black;
+    color: white;
+    font-weight:bold;
+}
+
+.btn-joinow:hover {
+    background-color: rgba(76, 76, 76);
+    cursor: pointer;
+}
+
+/* BARRA */
+.barra2{
+    display: flex;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.barra-inferior {
+    display: flex;
+    align-items: center;
+    
+    height: 50px;
+    width: 100%;
+    background-color: rgb(44, 80, 64);
+}
+
+.label-barra {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: aliceblue;
+    margin-left: 230px;
+}
+
+.label-barra:hover {
+    cursor:text;
+}
+
+/* PROMO */
+.promo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 95px;
+    height: 460px;
+    background-color: rgba(251, 245, 232);
+}
+
+.promo-left {
+    justify-content: center;
+    width: 550px;
+}
+
+.promo-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 460px;
+}
+
+.promo-right img {
+    width: 710px;
+    height: auto;
+}
+
+h2 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgba(50, 70, 47);
+    font-size:55px;
+}
+
+p {
+    margin-top: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: rgba(50, 70, 47);
+    font-size:20px;
+}
+
+.btn-joinow-promo {
+    margin-top: 30px;
+    border-radius: 20px;
+    height: 35px;
+    width: 90px;
+    background-color: rgba(0, 117, 74);
+    color: white;
+    font-weight:bold;
+}
+
+.btn-joinow-promo:hover {
+    background-color: rgba(25, 130, 90);
+    cursor: pointer;
+}
+
+.small-text {
+    font-size: 15px;
+    color: black;
+}
+
+.small-text a {
+    text-decoration: underline;
+    font-size: 15px;
+    color: black;
+    cursor: pointer;
+}
+
+.small-text a:hover {
+    text-decoration: none;
+}
+
+/* GET STARTED */
+.gt {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height: 520px;
+    width: 100%;
+    background-color: white;
+}
+
+.gt-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    list-style: none;
+    margin-top: 30px;
+    margin-left: 70px;
+    margin-right: 70px;
+    margin-bottom: 50px;
+}
+
+.step {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    width: 400px;
+    height: 200px;
+    margin: 0 15px;
+}
+
+.gt-title {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: black
+}
+
+.gt-subtitle {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: black
+}
+
+.step-title {
+    font-size: 20px;
+    color: black
+}
+
+.step-text {
+    font-size: 18px;
+    color: black;
+}
+
+.step-icon img {
+    height: 50px;
+    width: 50px;
+}
+
+/* GET FAVORITES */
+.gf {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 200px;
+    width: 100%;
+    background-color: rgba(241, 248, 245);
+}
+
+.gf-numbers {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 30px;
+}
+
+.number {
+    font-size: 28px;
+    margin: 0 20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: black;
+    cursor: pointer;
+}
+
+.star {
+    color: goldenrod;
+}
+
+/* GET FAVORITES */
+.gf2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 250px;
+    width: 100%;
+    background-color: rgba(212, 233, 226);
+}
+
+.gf2-img {
+    justify-content: center;
+    height: 180px;
+    width: 200px;
+}
+
+.gf2-img img {
+    height: 180px;
+    width: 200px;
+}
+
+.gf2-content {
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    height: 170px;
+    width: 380px;
+    margin-left: 90px;
+}
+
+.gf2-title {
+    font-size: 25px;
+    color: black;
+}
+
+.gf2-text{
+    font-size: 18px;
+    color: black;
+}
+
+/* ENDLESS EXTRAS */
+
+.gt {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height: 520px;
+    width: 100%;
+    background-color: white;
+}
+
+.gt-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+.ee {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height: 520px;
+    width: 100%;
+    background-color: white;
+}
+
+.ee-header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    list-style: none;
+    margin-top: 30px;
+    margin-left: 70px;
+    margin-right: 70px;
+    margin-bottom: 50px;
+}
+
+.step {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    width: 400px;
+    height: 200px;
+    margin: 0 15px;
+}
+
+.ee-title {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: black
+}
+
+.ee-subtitle {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: black
+}
+
+.step-title {
+    font-size: 20px;
+    color: black
+}
+
+.step-text {
+    font-size: 18px;
+    color: black;
+}
+
+.step-iconn img {
+    height: 100px;
+    width: 100px;
+}
